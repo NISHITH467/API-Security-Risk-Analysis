@@ -1,0 +1,48 @@
+PROJECT TITLE:
+API Security Risk Analysis
+
+1. INTRODUCTION
+
+API stands for Application Programming Interface.
+
+An API allows two different software applications to communicate with each other.
+
+API Security Risk Analysis is a project focused on understanding and identifying common security risks in APIs.
+
+2. PROJECT OBJECTIVE
+
+The main objective of this project is to:
+
+- Understand how APIs work.
+- Learn basic API testing.
+- Identify common API security risks.
+- Understand authentication and authorization.
+- Check input validation and rate limiting.
+- Suggest security improvements.
+
+3. TOOLS USED
+
+- Postman
+- Google Chrome
+- Google Docs
+- GitHub
+
+4. PROJECT SCOPE
+
+This project will use publicly available demo APIs and authorized testing environments for learning and security analysis.
+
+No unauthorized testing will be performed.
+
+5. EXPECTED RESULT
+
+A professional API Security Risk Analysis Report containing:
+
+- API overview
+- Security testing observations
+- Identified risks with evidence
+- Risk impact
+- Remediation suggestions
+- Final conclusion
+
+PROJECT STATUS:
+In Progress

@@ -1,0 +1,59 @@
+API TESTING - BASIC NOTES
+
+1. API MEANING
+API stands for Application Programming Interface.
+
+2. HTTP METHODS
+GET - Retrieve data.
+POST - Send or create data.
+PUT - Update data.
+DELETE - Delete data.
+
+3. HTTP STATUS CODES
+200 - OK
+201 - Created
+400 - Bad Request
+401 - Unauthorized
+403 - Forbidden
+404 - Not Found
+500 - Internal Server Error
+
+4. API REQUEST
+A request is sent by a client to an API.
+
+5. API RESPONSE
+A response is returned by the API to the client.
+
+6. PRACTICE API
+https://jsonplaceholder.typicode.com/users
+
+PROJECT STATUS:
+API Basics Learning Completed
+
+PUT Request Test
+
+.  Method: PUT
+. Endpoint:  https://jsonplaceholder.typicode.com/posts/1
+. Status Code: 200 OK
+. Result: Request successful.
+. Observation: API returned the updated post data.
+. Purpose: Practiced updating an existing resource using PUT.
+
+POST Request Test
+
+Method: POST
+Endpoint: https://jsonplaceholder.typicode.com/posts
+Status Code: 201 Created
+Result: Request successful.
+Purpose: Practiced sending new JSON data.
+Note: Demo response only; no permanent database record.
+
+DELETE Request Test
+
+Method: DELETE
+Endpoint: https://jsonplaceholder.typicode.com/posts/1
+Status Code: 200 OK
+Result: Request successful.
+Response: Empty JSON object {}
+Purpose: Practiced sending a DELETE request.
+Note: Demo response only; no permanent database deletion.

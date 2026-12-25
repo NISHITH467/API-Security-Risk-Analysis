@@ -1,0 +1,33 @@
+API SECURITY OBSERVATIONS
+
+Project: API Security Risk Analysis
+Target: JSONPlaceholder Demo API
+Endpoint: https://jsonplaceholder.typicode.com/users
+
+TEST 1: GET SINGLE USER
+Result: 200 OK
+Status: Successful
+
+TEST 2: GET ALL USERS
+Result: 200 OK
+Total Demo Users: 10
+
+TEST 3: RESPONSE HEADERS
+
+Observed:
+- X-Content-Type-Options: nosniff
+- X-Powered-By: Express
+- Server: cloudflare
+
+Not observed in inspected response:
+- Strict-Transport-Security
+- Content-Security-Policy
+- X-Frame-Options
+- Referrer-Policy
+- Permissions-Policy
+
+NOTE:
+Missing headers are preliminary observations.
+They are not confirmed vulnerabilities.
+Further validation is required.
+This is a public demo API used for learning.
